@@ -27,7 +27,7 @@ function fboton(e){
     // if (color.value=='#000000'){
     //     alert('DEBE SELECCIONAR UN COLOR')
     //     return
-    }
+    //}
     
     // Creación de elementos
     let bloque = document.createElement('div')
