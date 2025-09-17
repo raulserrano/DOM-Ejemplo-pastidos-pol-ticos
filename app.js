@@ -24,9 +24,9 @@ function fboton(e){
         return
     }
 
-    if (color.value=='#000000'){
-        alert('DEBE SELECCIONAR UN COLOR')
-        return
+    // if (color.value=='#000000'){
+    //     alert('DEBE SELECCIONAR UN COLOR')
+    //     return
     }
     
     // Creación de elementos
